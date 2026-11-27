@@ -1,4 +1,4 @@
-prev github @adedo-web (dont check btw 🤧)
+prev github @adedo-web https://github.com/adedo-web (dont check btw 🤧)
 ```
           ###%%%%@%***
        ####%%*-..:+##*+=#
