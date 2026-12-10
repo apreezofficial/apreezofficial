@@ -1,3 +1,4 @@
+full-time open-sourcerer & randomized builder. laravel and next.js fanboy.
 prev github [@adedo-web](https://github.com/adedo-web) (dont check btw 🤧)
 ```
           ###%%%%@%***
