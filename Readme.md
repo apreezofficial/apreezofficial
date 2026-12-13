@@ -4,7 +4,7 @@
   Laravel and Next.js fanboy. Coding for fun and for a living, 9+ hours a day.
 </p>
 
-<pre align="center">
+```
           ###%%%%@%***
        ####%%*-..:+##*+=#
     #**###%%-...--::##+=#%%#
@@ -21,7 +21,7 @@
     .  .:::::..---::-::--:
        .::::..:--:.:=::--
           ::..:--:.--.
-</pre>
+```
 
 ## About me
 
