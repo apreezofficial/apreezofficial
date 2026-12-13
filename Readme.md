@@ -1,4 +1,4 @@
-<h1 align="center">perpetual coder · full-time open-sourcerer · randomized builder</h1>
+<h3 align="center">perpetual coder · full-time open-sourcerer · randomized builder</h3>
 
 <p align="center">
   Laravel and Next.js fanboy. Coding for fun and for a living, 9+ hours a day.
