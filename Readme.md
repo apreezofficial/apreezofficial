@@ -4,6 +4,10 @@
   Laravel and Next.js fanboy. Coding for fun and for a living, 9+ hours a day.
 </p>
 
+<p align="center">
+prev github @adedo-web
+</p>
+
 ```
           ###%%%%@%***
        ####%%*-..:+##*+=#
