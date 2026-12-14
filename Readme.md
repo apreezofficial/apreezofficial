@@ -5,7 +5,11 @@
 </p>
 
 <p align="center">
-prev github @adedo-web
+  recently started building with swift, focused on creating tools i've always wanted to have on my phone and games for kids.
+  <br />
+  check out <a href="https://apkids.pxxl.pro">apkids.pxxl.pro</a>
+  <br /><br />
+  previous github: <a href="https://github.com/adedo-web">@adedo-web</a>
 </p>
 
 ```
