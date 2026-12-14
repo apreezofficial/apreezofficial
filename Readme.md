@@ -1,15 +1,15 @@
 <h3 align="center">perpetual coder · full-time open-sourcerer · randomized builder</h3>
 
 <p align="center">
-  Laravel and Next.js fanboy. Coding for fun and for a living, 9+ hours a day.
+  laravel and next.js fanboy, coding for fun and for a living, 9+ hours a day.
+  <br />
+  currently building with swift, building tools i've always wanted on my phone and games for kids.
+  <br />
+  check out <a href="https://apkids.pxxl.pro">apkids.pxxl.pro</a>
 </p>
 
 <p align="center">
-  recently started building with swift, focused on creating tools i've always wanted to have on my phone and games for kids.
-  <br />
-  check out <a href="https://apkids.pxxl.pro">apkids.pxxl.pro</a>
-  <br /><br />
-  previous github: <a href="https://github.com/adedo-web">@adedo-web</a>
+  <sub>previously <a href="https://github.com/adedo-web">@adedo-web</a></sub>
 </p>
 
 ```
