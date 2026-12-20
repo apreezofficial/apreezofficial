@@ -12,12 +12,6 @@
   <sub>previously <a href="https://github.com/adedo-web">@adedo-web</a></sub>
 </p>
 
-<a href="https://gitscore.live/apreezofficial">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/apreezofficial?style=card&theme=dark" />
-    <img src="https://gitscore.live/api/badge/apreezofficial?style=card" alt="GitScore for apreezofficial" />
-  </picture>
-</a>
 
 ## About me
 
@@ -40,3 +34,10 @@ For over a year I've ranked on Google for searches like [best web developer in n
 
 - Notes and thoughts: [penna.dev/apcodesphere](https://penna.dev/apcodesphere)
 - Work: [Geeks Global](https://geeksglobal.com)
+
+<a href="https://gitscore.live/apreezofficial">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/apreezofficial?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/apreezofficial?style=card" alt="GitScore for apreezofficial" />
+  </picture>
+</a>
