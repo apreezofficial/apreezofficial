@@ -12,24 +12,12 @@
   <sub>previously <a href="https://github.com/adedo-web">@adedo-web</a></sub>
 </p>
 
-```
-          ###%%%%@%***
-       ####%%*-..:+##*+=#
-    #**###%%-...--::##+=#%%#
-   %%%%%%%@# -:-+=+:=%*+%@%%%
-  *******##+-:::+::=+%**######
- --------=+-:=+-+**=+++==------
-=++++++++++*=.::=-:=#***++++++++
-==+++++***+=*-  ::=%--+******+++
-=-=***+--.  +%+.:+%#    ..:=**++
-=-=+#-  ........:.:..:::... :#*+
- =-+-  :-:---..:=-.::-=-:..: **
-  ==   :-:---:.-=-::--=-::...*
-   +.  .-::--..-=--::----:. .
-    .  .:::::..---::-::--:
-       .::::..:--:.:=::--
-          ::..:--:.--.
-```
+<a href="https://gitscore.live/apreezofficial">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/apreezofficial?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/apreezofficial?style=card" alt="GitScore for apreezofficial" />
+  </picture>
+</a>
 
 ## About me
 
