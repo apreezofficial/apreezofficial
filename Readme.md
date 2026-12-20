@@ -43,12 +43,12 @@ For over a year I've ranked on Google for searches like [best web developer in n
 
 ## What I'm into
 
-- 🧑‍💻 Building products and shipping open source
-- 🏋️ Working out in the gym
-- 🎮 Playing Subway Surfers
-- ⚡ Vibecoding cool stuff
+- Building products and shipping open source
+- Working out in the gym
+- Playing Subway Surfers or some apple arcade games
+- Vibecoding cool stuff and just using my credits
 
 ## Find me
 
-- ✍️ Notes and thoughts: [penna.dev/apcodesphere](https://penna.dev/apcodesphere)
-- 💼 Work: [Geeks Global](https://geeksglobal.com)
+- Notes and thoughts: [penna.dev/apcodesphere](https://penna.dev/apcodesphere)
+- Work: [Geeks Global](https://geeksglobal.com)
